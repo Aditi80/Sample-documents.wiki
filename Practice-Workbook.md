@@ -1,3 +1,8 @@
+# Table of Contents
+
+1. [Introduction](Intoduction)
+2. [Preface](Preface)
+
 # Title of my Document
 ## Sub-title
 Here is my documentation
